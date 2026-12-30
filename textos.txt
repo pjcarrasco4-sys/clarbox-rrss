@@ -1,89 +1,91 @@
 === 01-suelta-el-telefono
-¿Otra vez preguntando si está ya su coche? 📞
+¿Cuántos coches se te quedan a medias por coger el teléfono? 📞
 
-Suelta el teléfono. Con Clarbox grabas un vídeo corto de la avería, se lo mandas a tu cliente por WhatsApp y te aprueba el presupuesto desde su móvil.
+Suéltalo un rato. Con Clarbox grabas un vídeo corto de la avería, se lo mandas a tu cliente por WhatsApp y te aprueba el presupuesto con un toque desde su móvil.
 
-Tú sigues con las manos en el coche, que es lo tuyo.
+Mientras él decide, tú ya estás con el siguiente coche.
 
 === 02-no-telefonista
 Eres mecánico, no telefonista.
 
-Llave en una mano, móvil en el hombro y el coche a medias. Si te suena la foto, Clarbox está hecho para ti.
+Llave en una mano, móvil en el hombro y el coche a medias. Si la escena te suena, sabes lo que cuesta volver a coger el hilo después de cada llamada.
 
-Tu cliente ve en su móvil cómo va su coche, y tú terminas lo que tenías entre manos sin que te corten cada diez minutos.
+Clarbox le enseña a tu cliente cómo va su coche en el móvil. Él se queda tranquilo y tú terminas lo que habías empezado.
 
 === 03-tres-pasos
-Del «déjamelo» al «ya está listo», en 3 pasos. 👇
+Del «déjamelo» al «ya está listo» en 3 pasos. 👇
 
 1️⃣ Apuntas el coche: matrícula, nombre y teléfono.
-2️⃣ Le enseñas qué tiene, con una foto, un vídeo o una nota de voz.
+2️⃣ Le enseñas qué tiene con una foto, un vídeo o una nota de voz.
 3️⃣ Le avisas de que está listo, con su albarán.
 
-Sin formularios eternos y sin papeleo. Desliza y mira las pantallas.
+Si sabes mandar un WhatsApp, ya sabes usarlo. Desliza y mira las pantallas.
 
 === 04-un-toque
-Un toque y presupuesto aceptado. ✅
+Coche en el elevador, pieza localizada y tú esperando a que el cliente te coja el teléfono. ⏳
 
-Tu cliente ve en su móvil las piezas, la mano de obra y el total. Pulsa «Aceptar» y a ti te llega el aviso al momento.
+Mándale el presupuesto con Clarbox. Ve las piezas, la mano de obra y el total, pulsa «Aceptar» y te llega el aviso al momento.
 
-Se acabó esperar a que te devuelva la llamada para poder empezar.
+Un toque suyo y te pones a reparar.
 
 === 05-esta-ya-mi-coche
-«¿Está ya mi coche?» La pregunta que más se oye en un taller.
+«¿Está ya mi coche?» ¿Cuántas veces la has oído hoy? 😅
 
-Con Clarbox no hace falta que te la haga nadie: tu cliente abre su enlace y ve por qué fase va. Recibido, diagnóstico, presupuesto, en reparación o listo.
+Tu cliente llama porque no sabe nada. Con Clarbox abre su enlace y ve por qué fase va: recibido, diagnóstico, presupuesto, en reparación o listo.
 
-¿Cuántas veces te lo han preguntado hoy? 😅
+Quien puede mirarlo no necesita llamarte.
 
 === 06-las-921
 Son las 9:21 y aún no has tocado un coche.
 
-Ana, Marta, Luis, otra vez Ana… Cada llamada te saca de debajo del coche y luego hay que volver a coger el hilo.
+Ha llamado Ana. Luego Marta. Luego Luis. Y otra vez Ana. Cada llamada dura dos minutos, pero te saca de debajo del coche y vuelta a empezar.
 
-Con Clarbox cada cliente mira lo suyo en su móvil, y tu mañana vuelve a ser tuya.
+Con Clarbox cada cliente mira lo suyo en su móvil. Imagina llegar a las 9:21 con el primer coche ya encarrilado.
 
 === 07-cuatro-preguntas
-Las 4 preguntas que te hacen todos los días:
+Tus clientes te llaman para preguntar siempre estas 4 cosas:
 
 🔹 ¿Cómo va mi coche?
 🔹 ¿Qué le pasa?
 🔹 ¿Cuánto me cuesta?
 🔹 ¿Cuándo lo recojo?
 
-Con Clarbox, tu cliente encuentra las cuatro respuestas en un enlace. Desliza y te enseñamos dónde.
+Contéstalas una vez en Clarbox y las tendrán en su móvil a cualquier hora. Desliza y te enseñamos dónde aparece cada una.
 
 === 08-otra-vez
 Otra vez el teléfono. Otra vez la misma pregunta.
 
-No es que tus clientes sean pesados: es que no saben nada de su coche desde que te dejaron las llaves.
+Ponte en su lugar: te dejó las llaves por la mañana y desde entonces no sabe nada de su coche. Tú también llamarías.
 
-Enséñales cómo va y dejarán de llamar. Ellos se quedan tranquilos y tú trabajas seguido.
+Enséñale cómo va y se le quitan las ganas de preguntar. Con Clarbox lo haces en segundos y sigues trabajando.
 
 === 09-ensena-la-averia
-¿Tu cliente no se fía de la avería? Enséñasela. 🎥
+«¿Seguro que hay que cambiarla?» Enséñasela y que lo vea él. 🎥
 
-Una pastilla gastada se entiende mucho mejor viéndola que por teléfono. Grabas un vídeo al lado del coche, se lo mandas por WhatsApp y él decide con la avería delante.
+Por teléfono, una pastilla gastada es tu palabra. En vídeo, la ve con sus propios ojos.
+
+Grabas al lado del coche, se lo mandas por WhatsApp y decide con la avería delante.
 
 === 10-de-un-vistazo
-¿Qué coche falta por diagnosticar? ¿Cuál espera respuesta? ¿Cuál está para recoger?
+¿Cuántos coches tienes ahora mismo esperando un «sí» del cliente?
 
-Con Clarbox lo ves en una sola pantalla, ordenado por fases. Y cuando un cliente acepta el presupuesto, te sale arriba en verde.
+Si has tenido que pensarlo, esto es para ti. Clarbox te pone todos los coches en una pantalla, ordenados por fases, y cuando alguien acepta el presupuesto te sale arriba en verde.
 
-Sin libreta y sin preguntar a gritos de una punta a otra del taller.
+Cada coche parado esperando ocupa un hueco que podría estar trabajando.
 
 === 11-antes-y-ahora
-El mismo taller, con otra mañana.
+Mismo taller, mismos coches, otra mañana.
 
-Los coches son los mismos, los clientes también. Lo que cambia es cuánto rato pasas al teléfono y cuánto debajo del capó.
+A un lado, el teléfono sonando y los papelitos en el mostrador. Al otro, los clientes mirando en su móvil cómo va lo suyo.
 
-¿Con cuál de los dos lados te identificas hoy? Cuéntanoslo 👇
+¿A cuál de los dos lados se parece hoy tu taller? Cuéntanoslo 👇
 
 === 12-malentendidos
-«Yo no te dije que cambiaras eso.» Uf. 😬
+«Yo no te dije que cambiaras eso.» Y la pieza ya está puesta. 😬
 
-Pasa cuando las cosas se hablan de palabra y con prisas. Con Clarbox, tu cliente ve el presupuesto, lo acepta con un toque y queda por escrito.
+Lo que se habla de palabra y con prisas acaba costando dinero, un cliente o las dos cosas.
 
-Tú trabajas tranquilo y él sabe lo que paga antes de venir.
+Con Clarbox tu cliente ve el presupuesto, lo acepta con un toque y queda por escrito. Cuando viene a recoger, ya sabe lo que va a pagar.
 
 === 13-cosas-que-dejas
 5 cosas que dejas de hacer cuando empiezas con Clarbox:
@@ -94,83 +96,85 @@ Tú trabajas tranquilo y él sabe lo que paga antes de venir.
 ❌ Buscar el papelito
 ❌ Olvidarte de pedir la reseña
 
-¿Cuál quitarías tú la primera? Te leemos en los comentarios.
+¿Cuál te quita más tiempo a ti? Te leemos en los comentarios.
 
 === 14-un-video
-Un vídeo corto explica más que una llamada larga.
+Diez minutos explicando una avería por teléfono, y el cliente cuelga sin haberla entendido.
 
-«Mira, esta es tu pastilla y esta es una nueva.» Con eso el cliente ya lo ha entendido, sin palabras raras y sin dudas.
+Prueba con un vídeo corto: «Mira, esta es tu pastilla y esta es una nueva». Lo entiende cualquiera, aunque no sepa nada de coches.
 
-Grabas, envías y a otra cosa.
+Grabas, envías y sigues con lo tuyo.
 
 === 15-a-toques
-El presupuesto, a toques. 👆
+¿Cuántas veces has escrito «cambio de pastillas» este mes? 👆
 
-Pastillas, aceite, neumáticos, batería… Tus trabajos de siempre ya están cargados. Tocas uno, pones el precio y se añade.
+En Clarbox tus trabajos de siempre ya están cargados: pastillas, aceite, neumáticos, batería… Tocas uno, pones el precio y se suma al presupuesto.
 
-Nada de escribir lo mismo todos los días con los guantes puestos.
+Lo terminas junto al coche y le llega al cliente antes de que te quites los guantes.
 
 === 16-tres-pasos-video
-Un coche en tu taller, de principio a fin, en unos segundos de vídeo.
+Un coche en tu taller, de principio a fin, en lo que dura este vídeo.
 
 Apuntas la matrícula, le mandas la avería por WhatsApp y le avisas cuando está listo. Eso es todo lo que hay que aprender.
 
+Si lo has entendido a la primera, tu taller también.
+
 === 17-especialidades
-¿Mecánica, chapa, electricidad o lunas? 🔧🎨⚡
+¿Mecánica, chapa, electricidad o lunas? Tu taller ya viene montado. 🔧
 
-Dile a Clarbox qué hace tu taller y te aparecen tus trabajos habituales, listos para el presupuesto. Si haces de todo, márcalas todas.
+Dile a Clarbox qué haces y te aparecen tus trabajos habituales, listos para el presupuesto. Si haces de todo, márcalo todo.
 
-Y si te falta alguno, lo añades en un momento con tu tarifa.
+¿Te falta alguno? Lo añades en un momento con tu tarifa y ya lo tienes para siempre.
 
 === 18-sin-discutir
 Enseña la avería. Cobra sin discutir.
 
-Cuando el cliente ve el disco y la pastilla con sus propios ojos, la conversación cambia: ya no es «¿seguro que hace falta?», es «adelante».
+El cliente que solo oye un precio, regatea. El que ve el disco rayado y la pastilla en el hierro entiende por qué cuesta lo que cuesta.
 
-Tu trabajo se explica solo cuando se ve.
+Tu trabajo es bueno. Haz que se vea.
 
 === 19-mecanico
 Tú a los coches. Del «¿cómo va?» se encarga Clarbox.
 
-Tu cliente lo mira en su móvil cuando quiere: en el trabajo, en casa o en la cola del súper. Y a ti no te suena el teléfono.
+Tu cliente lo mira cuando quiere: en el trabajo, en casa o en la cola del súper. Y si lo mira a las once de la noche, a ti no te despierta nadie.
 
 === 20-resenas
-¿Cuándo está más contento tu cliente? Cuando recoge el coche arreglado. ⭐
+Hoy has dejado a varios clientes contentos. ¿Cuántos te han dejado una reseña? ⭐
 
-Ese es el momento de pedirle la reseña. Con Clarbox le llega el botón para opinar en Google junto al albarán, sin que tengas que acordarte.
+El mejor momento para pedirla es cuando recogen el coche arreglado. Con Clarbox les llega el botón de Google junto al albarán, sin que tengas que acordarte.
 
-Si crees que no es el momento, lo envías sin reseña. Tú decides.
+Y si con alguno prefieres no pedirla, se lo envías sin reseña. Tú decides.
 
 === 21-dos-pantallas
-Un coche, dos pantallas. 📱📱
+Esto es lo que ve tu cliente mientras tú trabajas. 📱📱
 
-En una, lo que haces tú. En la otra, lo que ve tu cliente. Desliza para seguir un cambio de pastillas desde la nota de voz hasta el «presupuesto aceptado».
+En una pantalla, lo que haces tú. En la otra, lo que le llega a él. Desliza y sigue un cambio de pastillas desde la nota de voz hasta el «presupuesto aceptado».
 
-Y lo mejor: tu cliente no instala nada. Abre un enlace y listo.
+Tu cliente no instala nada: abre un enlace, con el nombre y el logo de tu taller.
 
 === 22-mas-elevador
-Más horas de taller y menos de teléfono.
+El rato que pasas al teléfono no se lo cobras a nadie.
 
-Lo que se cobra es el rato que pasas arreglando coches, no el que pasas contando por teléfono cómo van.
+Haz la cuenta: cuántas llamadas te entran al día y cuántos minutos se te va cada una. Ese tiempo sale de tus horas de elevador.
 
-Clarbox avisa al cliente en segundos para que ese rato vuelva a donde tiene que estar.
+Clarbox avisa a tu cliente en segundos para que lo recuperes.
 
 === 23-resenas-video
 Tu cliente se va contento. ¿Y la reseña?
 
-Casi nadie se acuerda de dejarla al llegar a casa. Por eso Clarbox le pone el botón de Google delante justo al recoger el coche.
+Te dice «luego te la pongo», llega a casa y se le olvida. Por eso Clarbox le pone el botón de Google delante justo al recoger el coche.
 
-Más reseñas ayudan a que te encuentre quien busca taller cerca. ⭐
+El que busca taller cerca lee las reseñas antes de llamar. Que encuentre las tuyas. ⭐
 
 === 24-hoy-cero
-¿Cuánto pagas hoy por probar Clarbox? 0 €.
+Menos de 70 céntimos al día. Y el primer mes, 0 €.
 
-El primer mes es gratis en cualquier plan. Después, 19,90 € + IVA mes a mes, o desde 15,92 € + IVA al mes si pagas el año.
+Clarbox cuesta 19,90 € + IVA al mes, o desde 15,92 € + IVA al mes si pagas el año. Todo incluido y el mismo precio tengas un mecánico o seis.
 
-Sin permanencia y sin pagar por cada mecánico. Si no te convence, te das de baja antes de que acabe el mes y ya está.
+Un solo coche extra que metas al mes y ya está pagado. Pruébalo sin permanencia y, si no te convence, te das de baja antes de que acabe el mes gratis.
 
 === 25-dudas
-5 dudas que se tienen antes de probar Clarbox, con respuesta corta:
+«Suena bien, pero…» Las 5 dudas que se tienen antes de probar Clarbox:
 
 ¿Mi cliente instala algo? No.
 ¿Hay permanencia? No.
@@ -181,30 +185,32 @@ Sin permanencia y sin pagar por cada mecánico. Si no te convence, te das de baj
 ¿Te queda otra? Escríbela en los comentarios y te contestamos.
 
 === 26-taller-y-oficina
-Tú en el elevador y tu compañera en la oficina, viendo lo mismo. 💻📱
+«¿Le has dicho ya el precio al del Golf?» A gritos, de una punta a otra del taller. 📢
 
-Tú grabas el vídeo al lado de la avería. En la oficina preparan el presupuesto y resuelven las dudas. Lo que hace uno, el otro lo ve al momento.
+Con Clarbox tú grabas el vídeo al lado de la avería y en la oficina preparan el presupuesto desde el ordenador. Lo que hace uno, el otro lo ve al momento.
 
-Sin gritos y sin papelitos que se pierden.
+Una sola cuenta y todo el taller al día.
 
 === 27-revision
-Hace un año que Carmen cambió el aceite. ¿Quién se acuerda de avisarla? ⏰
+Carmen cambió el aceite hace un año. Si no la avisas tú, lo hará otro taller. ⏰
 
-Clarbox te dice a qué clientes les toca la revisión, y tú les escribes por WhatsApp desde ahí mismo.
+Clarbox te dice a qué clientes les toca la revisión, y les escribes por WhatsApp desde ahí mismo.
 
-Ella no se olvida del coche y a ti te entra trabajo.
+Ella cuida su coche y a ti te entra trabajo de alguien que ya te conoce.
 
 === 28-yo-no-te-dije
-De palabra, nadie se acuerda igual.
+De palabra, cada uno se acuerda de lo suyo.
 
-Tú recuerdas que te dijo que sí. Él recuerda otra cosa. Y los dos pasáis un mal rato en el mostrador.
+Tú recuerdas que te dijo que sí. Él recuerda otra cosa. Y los dos pasáis un mal rato en el mostrador, con el coche ya arreglado.
 
-Con el presupuesto aceptado por escrito en Clarbox, no hay nada que recordar.
+Con Clarbox el «sí» queda por escrito antes de que cojas la primera llave.
 
 === 29-nota-de-voz
 Tienes las manos llenas de grasa y suena el teléfono. 🛠️
 
-Graba una nota de voz al lado del coche y cuéntale a tu cliente qué has visto. La escucha en su móvil cuando puede, y tú no paras de trabajar.
+Con Clarbox grabas una nota de voz al lado del coche y le cuentas a tu cliente qué has visto. Él la escucha en su móvil cuando puede, con tu voz y tus palabras.
+
+Se fía más de quien le explica las cosas. Y tú sigues trabajando.
 
 === 30-empezar
 Empezar con Clarbox es más fácil que cambiar una rueda.
@@ -213,4 +219,4 @@ Empezar con Clarbox es más fácil que cambiar una rueda.
 2️⃣ Te llega el acceso por correo.
 3️⃣ Metes tu primer coche.
 
-Tienes un mes entero para probarlo con clientes de verdad y ver si te ahorra tiempo.
+Tienes un mes gratis para probarlo con tus clientes de verdad. Empieza con el próximo coche que entre por la puerta y compara.
