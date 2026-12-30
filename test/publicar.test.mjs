@@ -24,10 +24,10 @@ function meta({ falla = () => false } = {}) {
   });
   return new Promise(ok => s.listen(0, () => ok({ s, hechas, url: `http://localhost:${s.address().port}` })));
 }
-async function corre(estado, opciones) {
+async function corre(estado, opciones, args = []) {
   const m = await meta(opciones), f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'rrss-')), 'estado.json');
   if (estado) fs.writeFileSync(f, JSON.stringify(estado));
-  const p = spawn(process.execPath, ['scripts/publicar.mjs'], { env: { ...process.env, META_API: m.url, META_API_VIDEO: m.url, META_TOKEN: 'tok', PAUSA_MS: '5', IMG_BASE: 'https://img', ESTADO: f } });
+  const p = spawn(process.execPath, ['scripts/publicar.mjs', ...args], { env: { ...process.env, META_API: m.url, META_API_VIDEO: m.url, META_TOKEN: 'tok', PAUSA_MS: '5', IMG_BASE: 'https://img', ESTADO: f } });
   let salida = ''; p.stdout.on('data', d => salida += d); p.stderr.on('data', d => salida += d);
   const codigo = await new Promise(r => p.on('close', r)); m.s.close();
   return { codigo, salida, hechas: m.hechas, estado: fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null };
@@ -79,4 +79,12 @@ test('si falla una red, la otra sale y la que falló queda pendiente y se recupe
 test('al acabar la cola vuelve a empezar', async () => {
   const r = await corre({ publicados: cola.map(p => p.id), ultima: null });
   assert.equal(r.codigo, 0, r.salida); assert.deepEqual(r.estado.publicados, [cola[0].id]); assert.equal(r.estado.vuelta, 2);
+});
+
+test('simular comprueba la conexión y no publica nada', async () => {
+  const r = await corre(null, {}, ['--simular']);
+  assert.equal(r.codigo, 0, r.salida);
+  assert.match(r.salida, /Instagram @x/);
+  assert.ok(r.hechas.length && r.hechas.every(h => h.metodo === 'GET'));
+  assert.equal(r.estado, null);
 });

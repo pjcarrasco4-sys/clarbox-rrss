@@ -41,10 +41,10 @@ if (SIMULAR) {
   console.log(`--- SIMULACIÓN (${toca ? 'toca hoy' : 'hoy ya se ha publicado'}) · quedan ${quedan.length} de ${cola.length} · vuelta ${estado.vuelta} ---`);
   console.log(`${siguiente.tipo}: ${siguiente.archivos.join(', ')}`);
   for (const red of REDES) console.log(`\n[${red}] ${pie(red, siguiente).length} caracteres\n${pie(red, siguiente)}`);
-  process.exit(0);
+  if (!process.env.META_TOKEN) process.exit(0); // en GitHub hay token: sigue y comprueba la conexión, sin publicar
 }
 if (quedan.length <= 5) console.log(`::warning::Quedan ${quedan.length} publicaciones nuevas. Después se repite la cola desde el principio: añade más a textos.txt.`);
-if (!atrasados.length && !(toca && siguiente)) {
+if (!SIMULAR && !atrasados.length && !(toca && siguiente)) {
   console.log(`Nada que publicar ahora (última publicación: ${estado.ultima}).`);
   process.exit(0);
 }
@@ -86,6 +86,10 @@ const pagina = await conReintentos('Meta', async () => {
 });
 token = pagina.access_token;
 const ig = pagina.instagram_business_account;
+if (SIMULAR) {
+  console.log(`::${ig ? 'notice' : 'error'} title=Conexión con Meta::Página ${pagina.name} · Instagram ${ig ? '@' + ig.username : 'SIN VINCULAR'}`);
+  process.exit(ig ? 0 : 1);
+}
 
 /** Instagram procesa cada foto o vídeo antes de poder publicarlo (un reel puede tardar minutos). */
 async function listo(contenedor) {
