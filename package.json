@@ -1,0 +1,10 @@
+{
+  "name": "clarbox-rrss",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "publicar": "node scripts/publicar.mjs",
+    "simular": "node scripts/publicar.mjs --simular",
+    "test": "node --test test/"
+  }
+}
